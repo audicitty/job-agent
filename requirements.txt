@@ -1,0 +1,5 @@
+playwright
+pdfplumber
+python-docx
+scikit-learn
+numpy
